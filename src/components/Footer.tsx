@@ -11,19 +11,24 @@ export default function Footer() {
             Narrative<span className="text-gold-400">Pros</span>
           </div>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream/60">
-            Speech and communication coaching for leaders, speakers and
-            teams — built on personalized plans and measurable progress.
+            Speech and communication coaching for leaders, speakers and teams —
+            built on personalized plans and measurable progress.
           </p>
           <a
-            href="mailto:hello@narrativepros.com"
-            className="mt-5 inline-block text-sm font-medium text-gold-400 hover:text-gold-300"
-          >
-            hello@narrativepros.com
+            href="mailto:chris@narrativepros.com"
+            className="mt-5 inline-block text-sm font-medium text-gold-400 hover:text-gold-300">
+            chris@narrativepros.com
           </a>
           <div className="mt-6 flex gap-4 text-sm text-cream/60">
-            <a href="#" className="hover:text-cream">LinkedIn</a>
-            <a href="#" className="hover:text-cream">Instagram</a>
-            <a href="#" className="hover:text-cream">YouTube</a>
+            <a href="#" className="hover:text-cream">
+              LinkedIn
+            </a>
+            <a href="#" className="hover:text-cream">
+              Instagram
+            </a>
+            <a href="#" className="hover:text-cream">
+              YouTube
+            </a>
           </div>
         </div>
 
@@ -43,10 +48,26 @@ export default function Footer() {
         <div>
           <h4 className="text-sm font-semibold text-cream">Company</h4>
           <ul className="mt-4 space-y-2.5 text-sm text-cream/60">
-            <li><Link href="/about" className="hover:text-cream">About</Link></li>
-            <li><Link href="/#how-it-works" className="hover:text-cream">How it works</Link></li>
-            <li><Link href="/#testimonials" className="hover:text-cream">Testimonials</Link></li>
-            <li><Link href="/contact" className="hover:text-cream">Contact</Link></li>
+            <li>
+              <Link href="/about" className="hover:text-cream">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link href="/#how-it-works" className="hover:text-cream">
+                How it works
+              </Link>
+            </li>
+            <li>
+              <Link href="/#testimonials" className="hover:text-cream">
+                Testimonials
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact" className="hover:text-cream">
+                Contact
+              </Link>
+            </li>
           </ul>
         </div>
 
@@ -57,8 +78,7 @@ export default function Footer() {
           </p>
           <Link
             href="/contact"
-            className="mt-4 inline-block rounded-full bg-gold-500 px-5 py-2.5 text-sm font-semibold text-navy-950 hover:bg-gold-400"
-          >
+            className="mt-4 inline-block rounded-full bg-gold-500 px-5 py-2.5 text-sm font-semibold text-navy-950 hover:bg-gold-400">
             Book a session
           </Link>
         </div>
@@ -66,10 +86,16 @@ export default function Footer() {
 
       <div className="border-t border-cream/10">
         <Container className="flex flex-col items-center justify-between gap-3 py-6 text-xs text-cream/50 md:flex-row">
-          <p>© {new Date().getFullYear()} NarrativePros. All rights reserved.</p>
+          <p>
+            © {new Date().getFullYear()} NarrativePros. All rights reserved.
+          </p>
           <div className="flex gap-6">
-            <a href="#" className="hover:text-cream">Privacy Policy</a>
-            <a href="#" className="hover:text-cream">Terms of Service</a>
+            <a href="#" className="hover:text-cream">
+              Privacy Policy
+            </a>
+            <a href="#" className="hover:text-cream">
+              Terms of Service
+            </a>
           </div>
         </Container>
       </div>

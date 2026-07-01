@@ -113,19 +113,20 @@ export const processSteps = [
   },
 ];
 
+export const founder = {
+  name: "Chris Carlson",
+  title: "Founder & Chief Communication Coach",
+  bio: [
+    "Chris founded NarrativePros after three decades split between the courtroom and the stage — as a practicing immigration attorney and a professional actor with more than 40 film, stage and voice credits.",
+    "He holds a B.A. in International Relations from Carleton College and a J.D. from Hamline University School of Law, where he later returned as an adjunct professor of Oral Advocacy. He also leads a communication seminar for scientists at the University of Minnesota Medical School.",
+  ],
+};
+
 export const stats = [
   { value: "1,200+", label: "Speakers coached" },
   { value: "4.9/5", label: "Average client rating" },
   { value: "92%", label: "Report increased confidence within 6 sessions" },
-  { value: "15+", label: "Countries coached in" },
-];
-
-export const markets = [
-  "Australia",
-  "United States",
-  "Canada",
-  "United Kingdom",
-  "Online, worldwide",
+  { value: "20+", label: "Certified coaches on staff" },
 ];
 
 export const testimonials = [
