@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf8f3;
+  --foreground: #1a1f2b;
+
+  --color-navy-950: #060e1c;
+  --color-navy-900: #0b1c33;
+  --color-navy-800: #14335c;
+  --color-navy-700: #1c4272;
+
+  --color-gold-300: #e9d29a;
+  --color-gold-400: #dcb96a;
+  --color-gold-500: #c9a24b;
+  --color-gold-600: #a9812f;
+
+  --color-cream: #faf8f3;
+  --color-cream-dim: #f2eee3;
+  --color-ink: #1a1f2b;
+  --color-ink-soft: #4a5163;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-navy-950: var(--color-navy-950);
+  --color-navy-900: var(--color-navy-900);
+  --color-navy-800: var(--color-navy-800);
+  --color-navy-700: var(--color-navy-700);
+
+  --color-gold-300: var(--color-gold-300);
+  --color-gold-400: var(--color-gold-400);
+  --color-gold-500: var(--color-gold-500);
+  --color-gold-600: var(--color-gold-600);
+
+  --color-cream: var(--color-cream);
+  --color-cream-dim: var(--color-cream-dim);
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-fraunces);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif), Georgia, serif;
+}
